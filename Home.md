@@ -20,6 +20,23 @@ Or totally change the order:
 DRUPAL_FRESH_TARGETS := up build sync my-new-command post-install
 ```
 
+Currently there are following chains:
+
+```
+BUILD_TARGETS
+CLEAN_FOLDERS
+DRUPAL_FRESH_TARGETS
+DRUPAL_NEW_TARGETS
+DRUPAL_POST_INSTALL_TARGETS
+SYNC_TARGETS
+LINT_PHP_TARGETS
+FIX_TARGETS
+TEST_TARGETS
+SF_FRESH_TARGETS
+WP_FRESH_TARGETS
+WP_POST_INSTALL_TARGETS
+```
+
 ## Override variables
 
 You can do override variables without touching core files by editing `tools/make/override.mk`. This file exists only in your project.
