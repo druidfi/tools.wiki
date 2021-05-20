@@ -14,6 +14,12 @@ You can append a target:
 DRUPAL_FRESH_TARGETS += my-new-command
 ```
 
+Or totally change the order:
+
+```
+DRUPAL_FRESH_TARGETS := up build sync my-new-command post-install
+```
+
 ## Override variables
 
 You can do override variables without touching core files by editing `tools/make/override.mk`. This file exists only in your project.
