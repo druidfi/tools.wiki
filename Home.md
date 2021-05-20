@@ -8,6 +8,12 @@ There are some specific command chains which can be altered or replaced.
 
 E.g. `make fresh` is actually something like `make this and-that and-also-this`
 
+You can append a target:
+
+```
+DRUPAL_FRESH_TARGETS += my-new-command
+```
+
 ## Override variables
 
 You can do override variables without touching core files by editing `tools/make/override.mk`. This file exists only in your project.
