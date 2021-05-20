@@ -10,4 +10,4 @@ E.g. `make fresh` is actually something like `make this and-that and-also-this`
 
 ## Override variables
 
-You can do override variables without touching core files by editing `tools/make/override.mk`
+You can do override variables without touching core files by editing `tools/make/override.mk`. This file exists only in your project.
