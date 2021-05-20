@@ -4,3 +4,6 @@ You can create mk files to folder `tools/make/project` and they will be included
 
 ## Changing target prerequisites
 
+There are some specific command chains which can be altered or replaced.
+
+E.g. `make fresh` is actually something like `make this and-that and-also-this`
