@@ -14,7 +14,7 @@ PHONY += simplesamlphp-build
 simplesamlphp-build: COMPOSER_JSON_PATH := simplesamlphp
 simplesamlphp-build: ## Build SimpleSAMLphp
 	$(call step,Do Composer install for SimpleSAMLphp...)
-	$(call composer_on_${RUN_ON},install)
+	$(call composer,install)
 ```
 
 Which will execute this:
