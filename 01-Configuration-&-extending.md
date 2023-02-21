@@ -10,19 +10,19 @@ E.g. `make fresh` is actually something like `make this and-that and-also-this`
 
 You can append a target:
 
-```
+```make
 DRUPAL_FRESH_TARGETS += my-new-command
 ```
 
 Or totally change the order:
 
-```
+```make
 DRUPAL_FRESH_TARGETS := up build sync my-new-command post-install
 ```
 
 Currently there are following chains:
 
-```
+```make
 BUILD_TARGETS
 CLEAN_FOLDERS
 DRUPAL_FRESH_TARGETS
@@ -43,7 +43,7 @@ You can do override variables without touching core files by editing `tools/make
 
 Example where we change variables about CLI service:
 
-```
+```make
 # Docker CLI container
 CLI_SERVICE=myapp
 CLI_USER=myuser
