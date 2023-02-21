@@ -8,8 +8,7 @@ Sometimes a project might have an additional Composer installation. E.g. SimpleS
 
 That time you might wanna introduce custom target like this:
 
-```
-
+```make
 PHONY += simplesamlphp-build
 simplesamlphp-build: COMPOSER_JSON_PATH := simplesamlphp
 simplesamlphp-build: ## Build SimpleSAMLphp
@@ -19,8 +18,7 @@ simplesamlphp-build: ## Build SimpleSAMLphp
 
 Which will execute this:
 
-```
-
+```shell
 printf "\n⚡ \033[0;33mDo Composer install for SimpleSAMLphp...\033[0m\n\n"
-docker-compose exec -T -u wodby php sh -c "cd /var/www/html && composer --ansi --working-dir=simplesamlphp install"
+docker compose exec app sh -c "composer --ansi --working-dir=simplesamlphp install"
 ```
